@@ -8,11 +8,11 @@
 * docs - list[string] или Null - прикрепленные документы к объекту, отображаются в отдельном месте
 * comments - list[object] - список ссылок на другие объекты
 * decision - object или Null - ссылка на другой объект
-* utility_rating - int (default 0) - число отображающее полезность объекта
-* datetime_creation - datetime - время создания объекта
-* datetime_edit - datetime - время последнего редактирования объекта
+* utility_rating - int (default 0) - число отображающее полезность объекта (сумма лайков и дизлайков)
 * relevance_rating - float - число, отношение количества комментариев ко времени жизни объекта 
 * relevance_rating_day - float - число, отношение количества комментариев ко времени одного дня
+* datetime_creation - datetime - время создания объекта
+* datetime_edit - datetime - время последнего редактирования объекта
 
 
 Методы:
