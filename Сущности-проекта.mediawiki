@@ -1,6 +1,6 @@
 
     Сущности
-    ├── Abstract object
+    ├── Abstract object (https://github.com/Petros607/Robotic_hackaton_Kazan/wiki/Abstract-object)
     │   ├── Инициативы
     │   ├── Жалобы
     │   └── Проекты
